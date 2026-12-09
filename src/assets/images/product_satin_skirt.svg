@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" rx="20" fill="#F5EFE8"/>
+  <ellipse cx="200" cy="256" rx="90" ry="12" fill="#E3D7C9"/>
+  <!-- Brass Hanger -->
+  <path d="M200 42 C200 33 210 30 212 38 C213 43 200 48 200 54" stroke="#8B705B" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="134" y="54" width="132" height="10" rx="5" fill="#C4A88E" stroke="#8B705B" stroke-width="2"/>
+  <rect x="142" y="62" width="10" height="14" rx="2" fill="#8B705B"/>
+  <rect x="248" y="62" width="10" height="14" rx="2" fill="#8B705B"/>
+  <!-- Satin Tulip Mini Skirt -->
+  <defs>
+    <linearGradient id="satinGrad" x1="130" y1="74" x2="270" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E7D6C4"/>
+      <stop offset="50%" stop-color="#D4BBA3"/>
+      <stop offset="100%" stop-color="#C1A186"/>
+    </linearGradient>
+  </defs>
+  <path d="M148 74 L252 74 L276 228 Q228 244 202 222 Q174 244 124 228 Z" fill="url(#satinGrad)" stroke="#7D624E" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Tulip Wrap Drape -->
+  <path d="M158 92 Q200 130 250 112" stroke="#F8F2EA" stroke-width="2.5" stroke-linecap="round" opacity="0.75"/>
+  <path d="M202 92 Q212 162 202 222" stroke="#7D624E" stroke-width="2" stroke-linecap="round"/>
+  <path d="M152 146 Q182 174 198 164" stroke="#F8F2EA" stroke-width="2" stroke-linecap="round" opacity="0.65"/>
+  <rect x="147" y="74" width="106" height="16" rx="3" fill="#CEB299" stroke="#7D624E" stroke-width="2"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" rx="20" fill="#F5EFE8"/>
+  <ellipse cx="200" cy="264" rx="88" ry="12" fill="#E3D7C9"/>
+  <!-- Cropped Boucle Jacket -->
+  <path d="M138 66 L172 52 Q200 62 228 52 L262 66 L286 142 L258 148 L244 96 L246 156 L154 156 L156 96 L142 148 L114 142 Z" fill="#EFE8DF" stroke="#8B705B" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M200 60 L200 156" stroke="#A68B76" stroke-width="2" stroke-dasharray="4 4"/>
+  <!-- Pearl Buttons -->
+  <circle cx="192" cy="88" r="4" fill="#FFFDF9" stroke="#8B705B" stroke-width="1.5"/>
+  <circle cx="192" cy="112" r="4" fill="#FFFDF9" stroke="#8B705B" stroke-width="1.5"/>
+  <circle cx="192" cy="136" r="4" fill="#FFFDF9" stroke="#8B705B" stroke-width="1.5"/>
+  <!-- Pocket Flaps -->
+  <rect x="162" y="120" width="22" height="10" rx="2" fill="#E6DACD" stroke="#8B705B" stroke-width="1.5"/>
+  <rect x="216" y="120" width="22" height="10" rx="2" fill="#E6DACD" stroke="#8B705B" stroke-width="1.5"/>
+  <!-- Matching Mini Skirt -->
+  <path d="M156 168 L244 168 L264 248 Q200 256 136 248 Z" fill="#E8DDD0" stroke="#8B705B" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="155" y="166" width="90" height="14" rx="3" fill="#D9C8B8" stroke="#8B705B" stroke-width="2"/>
+  <line x1="184" y1="180" x2="178" y2="250" stroke="#C5B09B" stroke-width="1.5"/>
+  <line x1="216" y1="180" x2="222" y2="250" stroke="#C5B09B" stroke-width="1.5"/>
+  <!-- Gold Chain Trim -->
+  <path d="M172 52 Q200 66 228 52" stroke="#B69374" stroke-width="2.5" fill="none"/>
+</svg>

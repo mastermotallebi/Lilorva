@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" rx="20" fill="#F5EFE8"/>
+  <ellipse cx="200" cy="266" rx="94" ry="11" fill="#E3D7C9"/>
+  <!-- Babydoll Chiffon Dress -->
+  <defs>
+    <linearGradient id="chiffonGrad" x1="120" y1="50" x2="280" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F3DEDB"/>
+      <stop offset="60%" stop-color="#E8C6C1"/>
+      <stop offset="100%" stop-color="#D9AAA4"/>
+    </linearGradient>
+  </defs>
+  <!-- Puff Sleeves -->
+  <path d="M164 62 Q122 68 116 112 Q130 124 156 112 Z" fill="url(#chiffonGrad)" stroke="#8B635C" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M236 62 Q278 68 284 112 Q270 124 244 112 Z" fill="url(#chiffonGrad)" stroke="#8B635C" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Bodice & Sweetheart Neckline -->
+  <path d="M164 62 Q182 82 200 72 Q218 82 236 62 L232 132 L168 132 Z" fill="url(#chiffonGrad)" stroke="#8B635C" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Flowy Tiered Skirt -->
+  <path d="M168 132 L232 132 L274 246 Q200 260 126 246 Z" fill="url(#chiffonGrad)" stroke="#8B635C" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Ruffle Tier & Waist Ribbon -->
+  <rect x="166" y="126" width="68" height="10" rx="4" fill="#9E6B64"/>
+  <path d="M148 188 Q174 198 200 188 Q226 198 252 188" stroke="#9E6B64" stroke-width="1.8" stroke-dasharray="3 3" fill="none"/>
+  <line x1="184" y1="138" x2="168" y2="246" stroke="#FFFFFF" stroke-width="1.5" opacity="0.55"/>
+  <line x1="216" y1="138" x2="232" y2="246" stroke="#FFFFFF" stroke-width="1.5" opacity="0.55"/>
+</svg>

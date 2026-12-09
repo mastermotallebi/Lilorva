@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" rx="20" fill="#F5EFE8"/>
+  <ellipse cx="200" cy="248" rx="96" ry="13" fill="#E3D7C9"/>
+  <!-- Pearl Handle Arch -->
+  <circle cx="152" cy="112" r="7" fill="#FFFDF9" stroke="#A68B76" stroke-width="1.5"/>
+  <circle cx="161" cy="94" r="7" fill="#FFFDF9" stroke="#A68B76" stroke-width="1.5"/>
+  <circle cx="177" cy="80" r="7" fill="#FFFDF9" stroke="#A68B76" stroke-width="1.5"/>
+  <circle cx="200" cy="75" r="7" fill="#FFFDF9" stroke="#A68B76" stroke-width="1.5"/>
+  <circle cx="223" cy="80" r="7" fill="#FFFDF9" stroke="#A68B76" stroke-width="1.5"/>
+  <circle cx="239" cy="94" r="7" fill="#FFFDF9" stroke="#A68B76" stroke-width="1.5"/>
+  <circle cx="248" cy="112" r="7" fill="#FFFDF9" stroke="#A68B76" stroke-width="1.5"/>
+  <!-- Satin Clutch Body -->
+  <defs>
+    <linearGradient id="clutchGrad" x1="110" y1="115" x2="290" y2="235" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F2E7DC"/>
+      <stop offset="55%" stop-color="#DECBB8"/>
+      <stop offset="100%" stop-color="#C8AE96"/>
+    </linearGradient>
+  </defs>
+  <rect x="108" y="116" width="184" height="118" rx="22" fill="url(#clutchGrad)" stroke="#7D624E" stroke-width="2.5"/>
+  <!-- Envelope Flap -->
+  <path d="M110 130 L200 184 L290 130" stroke="#7D624E" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+  <!-- Gold Clasp -->
+  <circle cx="200" cy="184" r="10" fill="#D4B082" stroke="#7D624E" stroke-width="2"/>
+  <circle cx="200" cy="184" r="4" fill="#FFFDF9"/>
+</svg>

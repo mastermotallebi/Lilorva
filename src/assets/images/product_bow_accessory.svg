@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" rx="20" fill="#F5EFE8"/>
+  <ellipse cx="200" cy="248" rx="86" ry="11" fill="#E3D7C9"/>
+  <!-- Satin Hair Bow -->
+  <path d="M196 108 C142 74 102 88 112 126 C122 158 164 146 196 120 Z" fill="#EFE4D8" stroke="#7D624E" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M204 108 C258 74 298 88 288 126 C278 158 236 146 204 120 Z" fill="#EFE4D8" stroke="#7D624E" stroke-width="2.4" stroke-linejoin="round"/>
+  <!-- Bow Tails -->
+  <path d="M192 122 L152 204 L176 196 L196 128 Z" fill="#E4D4C3" stroke="#7D624E" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M208 122 L248 204 L224 196 L204 128 Z" fill="#E4D4C3" stroke="#7D624E" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Center Knot + Pearl -->
+  <rect x="188" y="102" width="24" height="26" rx="8" fill="#DFCBB8" stroke="#7D624E" stroke-width="2.2"/>
+  <circle cx="200" cy="115" r="5" fill="#FFFDF9" stroke="#7D624E" stroke-width="1.5"/>
+  <!-- Matching Pearl Earrings -->
+  <circle cx="136" cy="222" r="9" fill="#FFFDF9" stroke="#B69374" stroke-width="2"/>
+  <circle cx="136" cy="204" r="4.5" fill="#D4B082" stroke="#7D624E" stroke-width="1.5"/>
+  <circle cx="264" cy="222" r="9" fill="#FFFDF9" stroke="#B69374" stroke-width="2"/>
+  <circle cx="264" cy="204" r="4.5" fill="#D4B082" stroke="#7D624E" stroke-width="1.5"/>
+</svg>
